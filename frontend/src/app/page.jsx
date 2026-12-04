@@ -35,6 +35,8 @@ export default function Home() {
   });
 
   const [loading, setLoading] = useState(false);
+  const [modeDinamis, setModeDinamis] = useState(true);
+  const [lastUpdated, setLastUpdated] = useState('--:--:--');
   const [boundaryOpacity, setBoundaryOpacity] = useState(0.55);
   const mapRef = useRef(null);
 
@@ -55,6 +57,7 @@ export default function Home() {
           statsBulan: data.statsPerBulan || [],
           hotspots: data.allHotspots || [],
         });
+        setLastUpdated(new Date().toLocaleTimeString('id-ID', { hour12: false }));
       }
     } catch (err) {
       console.error('Error fetching dashboard data:', err);
@@ -114,6 +117,9 @@ export default function Home() {
         onRefresh={loadData}
         hotspotCount={dashboardData.hotspots.length}
         loading={loading}
+        modeDinamis={modeDinamis}
+        onToggleMode={() => setModeDinamis((prev) => !prev)}
+        lastUpdated={lastUpdated}
       />
 
       {/* 2. Left Statistics & Analytics Sidebar */}

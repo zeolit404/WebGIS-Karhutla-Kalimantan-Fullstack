@@ -11,11 +11,15 @@ export default function FilterNavbar({
   onRefresh,
   hotspotCount,
   loading,
+  modeDinamis = true,
+  onToggleMode,
+  lastUpdated = '--:--:--',
 }) {
   const [countdown, setCountdown] = useState(60);
 
   // Timer lokal terisolasi: Tidak memicu re-render pada seluruh halaman / chart
   useEffect(() => {
+    if (!modeDinamis) return;
     const timer = setInterval(() => {
       setCountdown((prev) => {
         if (prev <= 1) {
@@ -27,7 +31,7 @@ export default function FilterNavbar({
     }, 1000);
 
     return () => clearInterval(timer);
-  }, [onRefresh]);
+  }, [onRefresh, modeDinamis]);
 
   return (
     <nav className="absolute top-3 left-4 right-4 z-[1000] glass-panel rounded-2xl p-2.5 px-4 shadow-xl flex items-center justify-between gap-3 max-w-[calc(100vw-32px)]">
@@ -109,10 +113,33 @@ export default function FilterNavbar({
 
       {/* Quick Status & Timer */}
       <div className="flex items-center gap-2">
+        {filters.provinsi !== 'semua' && (
+          <button
+            onClick={() => onFilterChange('provinsi', 'semua')}
+            className="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-300 hover:bg-amber-100 transition-all"
+            title="Klik untuk menghapus filter wilayah"
+          >
+            <span>Wilayah: {filters.provinsi}</span>
+            <span className="font-bold">×</span>
+          </button>
+        )}
+
         <div className="hidden lg:flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
           <CheckCircle2 className="w-3.5 h-3.5" />
-          <span>GraphQL: {hotspotCount} Titik</span>
+          <span>{hotspotCount} Titik · {lastUpdated}</span>
         </div>
+
+        <button
+          onClick={onToggleMode}
+          className={`px-2.5 py-1 rounded-full text-xs font-semibold border transition-all cursor-pointer ${
+            modeDinamis
+              ? 'bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-100'
+              : 'bg-slate-100 text-slate-600 border-slate-300 hover:bg-slate-200'
+          }`}
+          title="Alihkan mode Statis / Dinamis (auto-polling 60 detik)"
+        >
+          {modeDinamis ? 'Dinamis' : 'Statis'}
+        </button>
 
         <button
           onClick={() => {
@@ -123,7 +150,7 @@ export default function FilterNavbar({
           title="Klik untuk refresh manual sekarang"
         >
           <RefreshCw className={`w-3.5 h-3.5 ${loading ? 'animate-spin' : ''}`} />
-          <span>{countdown}s</span>
+          <span>{modeDinamis ? `${countdown}s` : 'Pause'}</span>
         </button>
 
         <button

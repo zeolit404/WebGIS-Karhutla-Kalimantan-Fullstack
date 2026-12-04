@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Consolas, 'Segoe UI', monospace; background: #1e1e1e; color: #d4d4d4; margin: 0; padding: 18px; }
+.bar { background: #252526; padding: 10px 14px; border: 1px solid #3c3c3c; border-radius: 6px; margin-bottom: 12px; display:flex; justify-content:space-between; font-size: 13px; }
+.bar b { color: #4fc1ff; }
+table { width: 100%; border-collapse: collapse; font-size: 12px; background: #252526; border: 1px solid #3c3c3c; }
+th { background: #2d2d30; color: #cccccc; text-align: left; padding: 8px 10px; border-bottom: 1px solid #3c3c3c; }
+td { padding: 7px 10px; border-bottom: 1px solid #333; vertical-align: top; }
+.ok { color: #4ec9b0; font-weight: bold; }
+.url { color: #9cdcfe; word-break: break-all; max-width: 520px; }
+.hit { background: #14532d; color: #86efac; padding: 2px 7px; border-radius: 4px; font-weight: bold; }
+.gql { background: #1e3a8a; color: #93c5fd; padding: 2px 7px; border-radius: 4px; font-weight: bold; }
+.hdr { margin-top: 12px; background: #252526; border: 1px solid #3c3c3c; border-radius: 6px; padding: 10px 14px; font-size: 12px; }
+.hdr div { margin: 3px 0; }
+.k { color: #9cdcfe; } .v { color: #ce9178; }
+</style></head><body>
+<div class="bar">
+  <span><b>Chrome Network Capture</b> &mdash; http://localhost:3001/</span>
+  <span>Total: <b>87</b> requests | GraphQL: <b>5</b> | WMS GWC HIT: <b>26</b></span>
+</div>
+<table>
+  <tr><th>Method</th><th>Status</th><th>Request URL</th><th>Cache / Type</th><th>Gridset</th><th>Content-Type</th></tr>
+  <tr><td>POST</td><td class='ok'>200</td><td class='url'>http://localhost:3001/graphql</td><td><span class="gql">GraphQL</span></td><td>-</td><td>application/json</td></tr><tr><td>POST</td><td class='ok'>200</td><td class='url'>http://localhost:3001/graphql</td><td><span class="gql">GraphQL</span></td><td>-</td><td>application/json</td></tr><tr><td>POST</td><td class='ok'>200</td><td class='url'>http://localhost:3001/graphql</td><td><span class="gql">GraphQL</span></td><td>-</td><td>application/json</td></tr><tr><td>GET</td><td class='ok'>200</td><td class='url'>http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...</td><td><span class="hit">HIT</span></td><td>EPSG:900913</td><td>image/png</td></tr><tr><td>GET</td><td class='ok'>200</td><td class='url'>http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...</td><td><span class="hit">HIT</span></td><td>EPSG:900913</td><td>image/png</td></tr><tr><td>GET</td><td class='ok'>200</td><td class='url'>http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...</td><td><span class="hit">HIT</span></td><td>EPSG:900913</td><td>image/png</td></tr><tr><td>GET</td><td class='ok'>200</td><td class='url'>http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...</td><td><span class="hit">HIT</span></td><td>EPSG:900913</td><td>image/png</td></tr><tr><td>GET</td><td class='ok'>200</td><td class='url'>http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...</td><td><span class="hit">HIT</span></td><td>EPSG:900913</td><td>image/png</td></tr><tr><td>GET</td><td class='ok'>200</td><td class='url'>http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...</td><td><span class="hit">HIT</span></td><td>EPSG:900913</td><td>image/png</td></tr>
+</table>
+<div class="hdr">
+  <div><b>Sample Response Headers (GeoServer GeoWebCache WMS Tile):</b></div>
+  <div><span class="k">geowebcache-cache-result:</span> <span class="v">HIT</span></div>
+  <div><span class="k">geowebcache-gridset:</span> <span class="v">EPSG:900913</span></div>
+  <div><span class="k">geowebcache-tile-index:</span> <span class="v">[52, 31, 6]</span></div>
+  <div><span class="k">GraphQL POST /graphql (200 OK):</span> <span class="v">{"tahun": 2024, "bulan": 1, "provinsi": "Kalimantan Tengah"}</span></div>
+</div>
+</body></html>

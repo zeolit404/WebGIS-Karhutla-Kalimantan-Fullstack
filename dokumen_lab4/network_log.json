@@ -1,0 +1,698 @@
+[
+  {
+    "url": "http://localhost:3001/graphql",
+    "status": 200,
+    "method": "POST",
+    "gwcResult": "-",
+    "gwcGrid": "-",
+    "contentType": "application/json"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/graphql",
+    "status": 200,
+    "method": "POST",
+    "gwcResult": "-",
+    "gwcGrid": "-",
+    "contentType": "application/json"
+  },
+  {
+    "url": "http://localhost:3001/graphql",
+    "status": 200,
+    "method": "POST",
+    "gwcResult": "-",
+    "gwcGrid": "-",
+    "contentType": "application/json"
+  },
+  {
+    "url": "http://localhost:3001/graphql",
+    "status": 200,
+    "method": "POST",
+    "gwcResult": "-",
+    "gwcGrid": "-",
+    "contentType": "application/json"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "HIT",
+    "gwcGrid": "EPSG:900913",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/geoserver/praktikum/wms?service=WMS&request=GetMap&layers=praktikum%3Abatas_provinsi_kal...",
+    "status": 200,
+    "method": "GET",
+    "gwcResult": "MISS",
+    "gwcGrid": "-",
+    "contentType": "image/png"
+  },
+  {
+    "url": "http://localhost:3001/graphql",
+    "status": 200,
+    "method": "POST",
+    "gwcResult": "-",
+    "gwcGrid": "-",
+    "contentType": "application/json"
+  }
+]
